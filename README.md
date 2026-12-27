@@ -6,7 +6,7 @@
 </a>
 
 <a href="https://github.com/ImaduddeenKhan">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00C9A7&center=true&vCenter=true&width=900&lines=AppDev+Engineer+%40+Arango.ai;Building+open-source+AI%2C+voice+%26+agentic+tools.;Top+100+Global+Finalist+%E2%80%94+Google+Solution+Challenge+2025.;Winner+%E2%80%94+IEEE+R10+ACEI+Idea+Pitching+2025.;Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+Next.js+%E2%80%A2+MCP+%E2%80%A2+Agents;Currently+building+in+public+on+X+%F0%9F%9A%80" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00C9A7&center=true&vCenter=true&width=900&lines=AI+Engineer+%40+Arango.ai;Building+open-source+AI%2C+voice+%26+agentic+tools.;Top+100+Global+Finalist+%E2%80%94+Google+Solution+Challenge+2025.;Winner+%E2%80%94+IEEE+R10+ACEI+Idea+Pitching+2025.;Python+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI+%E2%80%A2+Next.js+%E2%80%A2+MCP+%E2%80%A2+Agents;Currently+building+in+public+on+X+%F0%9F%9A%80" alt="typing" />
 </a>
 
 <br/>
@@ -22,7 +22,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=ImaduddeenKhan&label=Profile%20Views&color=00c9a7&style=flat-square" />
 <img src="https://img.shields.io/github/followers/ImaduddeenKhan?label=Followers&style=flat-square&color=00c9a7" />
-<img src="https://img.shields.io/badge/AppDev%20Engineer-Arango.ai-00c9a7?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20Engineer-Arango.ai-00c9a7?style=flat-square" />
 <img src="https://img.shields.io/badge/Based%20in-Delhi%2C%20India-blueviolet?style=flat-square" />
 
 </div>
@@ -33,7 +33,7 @@
 
 ```python
 class Imaduddeen:
-    role        = "AppDev Engineer @ Arango.ai"
+    role        = "AI Engineer @ Arango.ai"
     education   = "B.Tech IT, GGU Bilaspur (2022 – 2026)"
     location    = "Delhi, India"
     focus       = ["Production AI", "Open Source", "GenAI", "Adv RAG", "AI Agents", "MCP"]
@@ -42,7 +42,7 @@ class Imaduddeen:
     mantra      = "Ship fast, measure honestly, build in public."
 ```
 
-- **AppDev Engineer at Arango.ai** — building production AI & application systems.
+- **AI Engineer at Arango.ai** — building production AI systems.
 - Creator of open-source tools across **voice AI, shared agent memory, federated learning, web extraction, and competitor intelligence**.
 - Deep interest in **Retrieval-Augmented Generation, multi-agent orchestration, MCP, and ML deployment**.
 - **Building in public on X** — sharing experiments, failures, and shipped wins → [@AiWith56327](https://x.com/AiWith56327).
@@ -59,10 +59,10 @@ class Imaduddeen:
 <td width="33%" valign="top">
 
 ### Arango.ai
-**AppDev Engineer**
+**AI Engineer**
 <br/><i>Present</i>
 
-- Working on AI engineering and application development at **Arango.ai**.
+- Working on AI engineering at **Arango.ai**.
 - Active across the ArangoDB GitHub ecosystem (`arangodb`, `arangodb-helper`, `arangoml`).
 
 </td>
@@ -310,7 +310,7 @@ I share what I'm building, breaking, and learning — across long-form and short
 
 <div align="center">
 
-Building open-source AI tools and engineering systems as **AppDev Engineer @ Arango.ai**.<br/>
+Building open-source AI tools and engineering systems as **AI Engineer @ Arango.ai**.<br/>
 If you want to collaborate on open source or talk RAG, MCP, and Agents — my inbox is open.
 
 📧 **aiwithimad@gmail.com** &nbsp;·&nbsp; 📱 **+91 9125197678**
