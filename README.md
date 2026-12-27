@@ -63,7 +63,6 @@ class Imaduddeen:
 <br/><i>Present</i>
 
 - Working on AI engineering at **Arango.ai**.
-- Active across the ArangoDB GitHub ecosystem (`arangodb`, `arangodb-helper`, `arangoml`).
 
 </td>
 <td width="33%" valign="top">
