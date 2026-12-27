@@ -70,7 +70,7 @@ class Imaduddeen:
 ### SIZH IT Solutions Pvt. Ltd.
 **AI Engineer (Full-Time)** &nbsp;·&nbsp; Noida, India
 <br/><i>June – October 2026</i>
-<br/><sub><i>Previously AI Developer Intern (Dec 2025 – May 2026)</i></sub>
+<br/><sub><i>Previously AI Engineer Intern (Nov 2025 – May 2026)</i></sub>
 
 - Built **AI Solutions** for a heavy-haul logistics company powering real-time order management & customer support.
 - Engineered backend automation for supply-chain workflows — cut order creation from **1.5 min → 16 sec** (≈ **5.6× faster**).
